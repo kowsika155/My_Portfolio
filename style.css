@@ -1,0 +1,320 @@
+/*header*/
+.main{
+    font-family: Arial, sans-serif;
+}
+.name{
+    color:black;
+    font-size: 2em;
+}
+.taskbar{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-evenly;
+    font size:10px;
+    width:300px;
+    align-items:center;
+}
+.head{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+}
+#line{
+    border-bottom: 2px solid rgb(199, 193, 193) ;
+    border-width: 1px;
+}
+
+/* home */
+
+.home{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    align-items: flex-start;
+    width: 80%;
+    margin: 40px auto;
+    gap: 50px;
+}
+/*left*/
+.info{
+    width: 60%;
+    padding: 0;
+    border: none;
+    display: flex;
+    flex-direction:column;
+    justify-content:flex-start;
+  
+} 
+.hello{
+    font-size: 2em;
+}
+.code{
+    color: blue;
+     font-size:80%;
+    margin-top: 5px;
+}
+.info p{
+    font-size: 70%;
+}
+.info button{
+    width: fit-content;
+    background-color: #2463d4;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 4px;
+    border: none;
+    font-size:10px;
+}
+/*right*/
+.profile{
+     width: 40%;
+    background-color: #f1f2f4;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 10px;
+}
+.profile h3 {
+    text-align: center;
+    font-size: 24px;
+}
+.profile p{
+     font-size: 16px;
+    line-height: 1.4;
+}
+#h1{
+    font-size: 15px;
+}
+
+/*bio*/
+.bio{
+    width: 100%;
+    height: 350px;
+    display: flex;
+    flex-direction:column;
+    justify-content:space-between;
+    align-items: center;
+    background-color: rgb(234, 234, 234);
+    font-size: 15px;
+    padding: 40px;
+    box-sizing: border-box;
+
+}
+ 
+.t{
+      font-size: 2em;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: black;
+    background-color:white;
+}
+
+.container {
+    width: 75%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+h2 {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.sb {
+    text-align: center;
+    color:grey;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+
+/* portfolio  */
+
+.portfolio {
+    background-color: white;
+    padding: 45px 0;
+}
+
+.pco {
+    display: flex;
+    gap: 15px;
+}
+
+.pc {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+}
+
+.pc h3 {
+    font-size: 17px;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.pc p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #6b7280;
+    margin-bottom: 0;
+}
+
+
+/* skills*/
+
+.skills {
+    background-color: #f9fafb;
+    padding: 45px 0;
+}
+
+.sco {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.ts {
+    flex: 2;
+    background-color: #ffffff;
+    padding: 25px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.lan {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 25px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.ts h3,
+.lan h3 {
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.ts h4 {
+    font-size: 14px;
+    color: #2563eb;
+    margin-bottom: 12px;
+}
+
+.sl {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.sl span {
+    display: inline-block;
+    padding: 8px 14px;
+    background-color: #f9fafb;
+    border: 1px solid #d1d5db;
+    border-radius: 25px;
+    font-size: 13px;
+    color: #374151;
+}
+
+.languages > p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #6b7280;
+}
+
+.lC {
+    background-color: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    padding: 15px;
+    margin-top: 12px;
+}
+
+.lC h4 {
+    margin: 0 0 8px;
+    font-size: 14px;
+}
+
+.lC p {
+    margin: 0;
+    font-size: 12px;
+    color: #6b7280;
+}
+
+
+/* contact */
+
+.contact {
+    background-color: #f3f4f6;
+    padding: 45px 0;
+}
+
+.contact-card {
+    width: 65%;
+    margin: auto;
+    padding: 25px;
+    text-align: center;
+    background-color:white;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.contact-card p {
+    font-size: 14px;
+    color: #4b5563;
+    margin: 12px 0;
+    overflow-wrap: anywhere;
+}
+
+.contact-card strong {
+    color: #111827;
+}
+
+.footer {
+    background-color:white;
+    border-top: 1px solid #e5e7eb;
+    padding: 15px;
+    text-align: center;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 13px;
+    color:grey;
+}
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .portfolio-container {
+        flex-direction: column;
+    }
+
+    .skills-container {
+        flex-direction: column;
+    }
+
+    .technical-skills,
+    .languages {
+        width: 100%;
+    }
+
+    .contact-card {
+        width: 100%;
+    }
+}
